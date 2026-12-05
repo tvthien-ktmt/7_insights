@@ -1,0 +1,15 @@
+# ESP-IDF build and generated files
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+
+# Local IDE / tooling config
+.vscode/
+.clangd
+.cache/
+
+# OS / temp files
+.DS_Store
+Thumbs.db
+*~
